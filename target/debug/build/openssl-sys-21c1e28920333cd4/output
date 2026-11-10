@@ -129,7 +129,7 @@ cargo:rerun-if-env-changed=CFLAGS_x86_64_unknown_linux_gnu
 CFLAGS_x86_64_unknown_linux_gnu = None
 cargo:rerun-if-env-changed=CFLAGS_x86_64-unknown-linux-gnu
 CFLAGS_x86_64-unknown-linux-gnu = None
-version: 3_0_13
+version: 3_5_5
 cargo:rustc-cfg=osslconf="OPENSSL_NO_IDEA"
 cargo:rustc-cfg=osslconf="OPENSSL_NO_SSL3_METHOD"
 cargo:conf=OPENSSL_NO_IDEA,OPENSSL_NO_SSL3_METHOD
@@ -147,5 +147,9 @@ cargo:rustc-cfg=ossl111b
 cargo:rustc-cfg=ossl111c
 cargo:rustc-cfg=ossl111d
 cargo:rustc-cfg=ossl300
-cargo:version_number=300000d0
+cargo:rustc-cfg=ossl320
+cargo:rustc-cfg=ossl330
+cargo:rustc-cfg=ossl340
+cargo:rustc-cfg=ossl350
+cargo:version_number=30500050
 cargo:include=/usr/include

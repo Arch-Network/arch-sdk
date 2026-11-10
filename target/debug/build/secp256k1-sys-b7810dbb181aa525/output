@@ -95,6 +95,10 @@ cargo:rerun-if-env-changed=CFLAGS_x86_64_unknown_linux_gnu
 CFLAGS_x86_64_unknown_linux_gnu = None
 cargo:rerun-if-env-changed=CFLAGS_x86_64-unknown-linux-gnu
 CFLAGS_x86_64-unknown-linux-gnu = None
+cargo:warning=In file included from depend/secp256k1/src/secp256k1.c:766:
+cargo:warning=depend/secp256k1/src/modules/schnorrsig/main_impl.h:48:46: warning: initializer-string for array of 'unsigned char' truncates NUL terminator but destination lacks 'nonstring' attribute (14 chars into 13 available) [-Wunterminated-string-initialization]
+cargo:warning=   48 | static const unsigned char bip340_algo[13] = "BIP0340/nonce";
+cargo:warning=      |                                              ^~~~~~~~~~~~~~~
 cargo:rerun-if-env-changed=AR_x86_64-unknown-linux-gnu
 AR_x86_64-unknown-linux-gnu = None
 cargo:rerun-if-env-changed=AR_x86_64_unknown_linux_gnu
